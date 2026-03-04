@@ -20,11 +20,17 @@ The system predicts engagement levels from video-based features using trained de
 
 ### 🔹 4-Level Classification
 
-* Very Low
-* Low
-* High
-* Very High
+* Not Engaged
+* Barely- Engaged
+* Engaged
+* Highly Engaged
+  
+### 🔹 3-Level Classification
 
+* Not Engaged
+* Engaged
+* Highly Engaged
+  
 ### 🔹 Binary Classification
 
 * Very Low (Disengaged)
@@ -36,8 +42,9 @@ The system predicts engagement levels from video-based features using trained de
 
 | Task Type              | Accuracy | Stability | Deployment Suitability |
 | ---------------------- | -------- | --------- | ---------------------- |
-| 4-Level Classification | 60.7%    | Medium    | Analytics / Research   |
-| Binary Classification  | 77.1%    | High      | Real-Time Systems      |
+| 4-Level Classification | 67.7%    | Medium    | Analytics / Research   |
+| 3-Level Classification | 76.22%   | Medium    | Analytics              |
+| Binary Classification  | 85.1%    | High      | Real-Time Systems      |
 
 ---
 
